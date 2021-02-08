@@ -1,4 +1,5 @@
 * Flask (pip install flask)
 * Flask-SQLAlchemy (pip install Flask-SQLAlchemy)
 * Flask-Migrate (pip install Flask-Migrate)
+* DotEnv (pip install python-dotenv)
 * Postgres (https://www.postgresql.org/)
